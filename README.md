@@ -37,7 +37,7 @@ A professional Telegram bot designed to facilitate motorcycle lottery businesses
 
 2. **Install dependencies**:
    ```bash
-   pip install python-telegram-bot sqlalchemy python-dotenv psycopg2-binary
+   pip install python-telegram-bot sqlalchemy python-dotenv psycopg2-binary "psycopg[binary]>=3.1"
    ```
 
 3. **Configure Environment Variables**:
